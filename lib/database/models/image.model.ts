@@ -1,6 +1,7 @@
-import { Document, Schema, model, models } from "mongoose";
+import { Schema, model, models } from "mongoose";
 
-export interface IImage extends Document {
+export interface IImage {
+  _id: string;
   title: string;
   transformationType: string;
   publicId: string;
